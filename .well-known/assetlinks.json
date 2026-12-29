@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.hesenlirza24_png.twa",
+    "sha256_cert_fingerprints": ["39:80:4A:1C:2C:16:CD:0E:6E:A1:A3:AD:5F:B1:A7:C2:F1:63:D1:1C:52:A3:9D:EC:C8:AD:9F:1D:CE:1D:02:90"]
+  }
+}]
